@@ -14,5 +14,6 @@ They are reference code; adjust pins, backlight, touch and other settings to you
 | [`esp32p4-idf6-co6300-mipi-lvgl-port-lvgl9-ppa`](./esp32p4-idf6-co6300-mipi-lvgl-port-lvgl9-ppa/) | ESP32-P4 · ESP-IDF 6 | CO6300 | MIPI | LVGL 9、PPA 硬件加速 / LVGL 9, PPA acceleration |
 | [`esp32p4-idf6-cst3530-touch-i2c`](./esp32p4-idf6-cst3530-touch-i2c/) | ESP32-P4 · ESP-IDF 6 | CST3530 | I2C | 触摸 / touch |
 | [`esp32p4-idf6-i2c-scanner`](./esp32p4-idf6-i2c-scanner/) | ESP32-P4 · ESP-IDF 6 | — | I2C | I2C 设备扫描 / I2C scanner |
+| [`rk3506-buildroot-co6300-mipi-262x928`](./rk3506-buildroot-co6300-mipi-262x928/) | Rockchip RK3506 · Linux | CO6300 | MIPI | 设备树与触摸驱动参考、I2C 触摸驱动添加指南 / Device tree and touch driver reference, I2C touch driver guide |
 
 如有问题请联系技术支持。 / Contact technical support if you have questions.
