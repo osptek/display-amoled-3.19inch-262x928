@@ -5,4 +5,4 @@
 cmake_minimum_required(VERSION 3.5)
 
 include($ENV{IDF_PATH}/tools/cmake/project.cmake)
-project(esp32p4-idf6_co6300-mipi_esp-lvgl-port_lvgl9_ppa)
+project(esp32p4-idf6_co6300-mipi_osptek-boot-anim_lvgl9_ppa)
