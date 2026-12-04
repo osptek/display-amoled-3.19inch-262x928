@@ -151,9 +151,6 @@ static void start_efc_player(lv_display_t *disp)
 {
     lvgl_port_lock(0);
 
-    lv_disp_set_rotation(disp, LV_DISP_ROTATION_90);
-    // lv_disp_set_rotation(disp, LV_DISP_ROTATION_270);
-
     lv_obj_t *screen = lv_disp_get_scr_act(disp);
 
     s_efc_anim = lv_efc_create(screen);
@@ -391,6 +388,15 @@ esp_err_t app_lvgl_init() {
             },
     };
     lvgl_disp = lvgl_port_add_disp_dsi(&disp_cfg, &dsi_cfg);
+
+    if (lvgl_disp) {
+    lvgl_port_lock(0);
+    lv_disp_set_rotation(lvgl_disp, LV_DISP_ROTATION_90);
+    lv_obj_t *scr = lv_disp_get_scr_act(lvgl_disp);
+    lv_obj_set_style_bg_color(scr, lv_color_black(), LV_PART_MAIN);
+    lv_obj_set_style_bg_opa(scr, LV_OPA_COVER, LV_PART_MAIN);
+    lvgl_port_unlock();
+    };    
 
     const lvgl_port_touch_cfg_t touch_cfg = {
         .disp = lvgl_disp,
